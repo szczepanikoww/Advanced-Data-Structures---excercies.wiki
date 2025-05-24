@@ -14,7 +14,7 @@ Ta wiki ma na celu:
 ***
 
 ## Znajdziesz tutaj implementacje następujących struktur danych:
-1.  Tablice (arrays)
+1.  [Tablica (array)](https://github.com/szczepanikoww/Advanced-Data-Structures---excercies/wiki/Tablice-(arrays))
 2.  Lista powiązana
 3.  Stos (LIFO)
 4.  Kolejka (FIFO)
