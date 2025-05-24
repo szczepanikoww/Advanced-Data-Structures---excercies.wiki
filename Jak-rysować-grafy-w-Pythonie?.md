@@ -42,8 +42,7 @@ nx.draw(
     font_color="white",
     edge_color="gray"
 )
-plt.title("Graf nieskierowany")
-plt.show()
+plt.show()  #BEZ plt.show() NASZ GRAF SIĘ NIE WYŚWIETLI
 ```
 
 ![image](https://github.com/user-attachments/assets/516e8db7-a9f0-464c-88f7-38306f89abde)
@@ -59,7 +58,11 @@ import matplotlib.pyplot as plt
 
 G = nx.DiGraph()  # Graf skierowany
 
-G.add_edge("A", "B")
+# W tym przypadku kolejność wierzchołków w funkcji add_edge() ma znaczenie 
+# - add_edge("A", "B") narysuje krawędź skierowaną od A do B
+# - add_edge("B", "A") narysuje krawędź skierowaną od B do A
+
+G.add_edge("A", "B") 
 G.add_edge("B", "A")
 G.add_edge("C", "A")
 G.add_edge("C", "B")
@@ -76,8 +79,7 @@ nx.draw(
     font_color="white",
     edge_color="black"
 )
-plt.title("Graf skierowany")
-plt.show()
+plt.show() #BEZ plt.show() NASZ GRAF SIĘ NIE WYŚWIETLI
 ```
 ![image](https://github.com/user-attachments/assets/28c2d02a-95a7-4f3f-ba22-5317474fcff4)
 
@@ -110,9 +112,17 @@ networkx.draw(
 ```
 
 Aby łatwiej można było sobie wyobrazić, w jaki sposób przypisać pozycje dla każdego wierzchołka wystarczy popatrzyć na obraz poniżej:
+
+
 ![image](https://github.com/user-attachments/assets/29cee394-fb9a-4ec1-aad7-6c59cb37a92e)
 
 Wierzchołki rysowane są w układzie kartezjańskim i na obrazku powyżej zajmują takie same pozycje, jak w przykładowym kodzie powyżej.
+Jeśli chcesz wyświetlić swój graf z siatką, wystarczy, że przed wyświetleniem wykresu dodasz te dwie linijki kodu:
+
+```python
+plt.axis('on')
+plt.grid(True)
+```
 
 Na potrzeby projektu wystarczą umiejętności rysowania tych dwóch rodzajów grafów. Jeżeli temat cię zaciekawił, zajrzyj do dokumentacji po więcej informacji: [naucz się rysować grafy](https://networkx.org/documentation/stable/reference/drawing.html)
 
