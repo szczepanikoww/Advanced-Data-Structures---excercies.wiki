@@ -82,5 +82,5 @@ plt.show()
 
 ***
 
-Na potrzeby projektu, wystarczą umiejętności rysowania tych dwóch rodzajów grafów. Jeżeli temat cię zaciekawił, zajrzyj do dokumentacji po więcej informacji: [naucz się rysować grafy](https://networkx.org/documentation/stable/reference/drawing.html)
+Na potrzeby projektu wystarczą umiejętności rysowania tych dwóch rodzajów grafów. Jeżeli temat cię zaciekawił, zajrzyj do dokumentacji po więcej informacji: [naucz się rysować grafy](https://networkx.org/documentation/stable/reference/drawing.html)
 
