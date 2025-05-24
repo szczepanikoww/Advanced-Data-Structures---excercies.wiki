@@ -83,5 +83,36 @@ plt.show()
 
 ***
 
+## 4. Ustawianie pozycji wierzchołków
+
+Z uwagi na to, że pozycjonowanie wierzchołków przy rysowaniu grafu za pomocą biblioteki ``networkx`` przebiega w sposób losowy (tzn. wierzchołki podczas rysowania są umieszczane w losowych pozycjach), nie zawsze utworzymy ten sam graf na grafice. 
+
+Możemy jednak rozwiązać ten problem w łatwy sposób. Jako argument do funkcji ``networkx.draw()`` możemy przekazać strukturę danych, która będzie zawierała statyczne pozycje dla każdego wierzchołka. Jest to przydatny sposób, ale dla małych grafów. Dla większych grafów ciężko byłoby napisać taką strukturę:
+
+```python
+positions = {
+    "A": (0, 1),
+    "B": (1, 2),
+    "C": (2, 1),
+    "D": (1, 0),
+
+    "E": (-1, 1),
+    "F": (1, 3),
+    "G": (3, 1),
+    "H": (1, -1),
+}
+
+networkx.draw(
+    G,          #graf, który chcemy narysować
+    positions   #pozycje wierzchołków
+    ...
+}
+```
+
+Aby łatwiej można było sobie wyobrazić, w jaki sposób przypisać pozycje dla każdego wierzchołka wystarczy popatrzyć na obraz poniżej:
+![image](https://github.com/user-attachments/assets/29cee394-fb9a-4ec1-aad7-6c59cb37a92e)
+
+Wierzchołki rysowane są w układzie kartezjańskim i na obrazku powyżej zajmują takie same pozycje, jak w przykładowym kodzie powyżej.
+
 Na potrzeby projektu wystarczą umiejętności rysowania tych dwóch rodzajów grafów. Jeżeli temat cię zaciekawił, zajrzyj do dokumentacji po więcej informacji: [naucz się rysować grafy](https://networkx.org/documentation/stable/reference/drawing.html)
 
