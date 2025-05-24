@@ -27,9 +27,10 @@ G = nx.Graph()
 
 # Dodajemy krawędzie (wierzchołki są tworzone automatycznie)
 G.add_edge("A", "B")
-G.add_edge("A", "C")
+G.add_edge("A", "D")
 G.add_edge("B", "D")
 G.add_edge("C", "D")
+G.add_edge("A", "E")
 
 # Rysujemy graf z etykietami
 nx.draw(
