@@ -14,7 +14,7 @@ Ta wiki ma na celu:
 ***
 
 ## Znajdziesz tutaj implementacje następujących struktur danych:
-1.  [Tablica (array)](https://github.com/szczepanikoww/Advanced-Data-Structures---excercies/wiki/Tablice-(arrays))
+1.  [Tablica (array)](https://github.com/szczepanikoww/Advanced-Data-Structures---excercies/wiki/01.-Tablice-(arrays))
 2.  [Lista powiązana](https://github.com/szczepanikoww/Advanced-Data-Structures---excercies/wiki/02.-Lista-powi%C4%85zana-(Linked-List))
 3.  [Stos (LIFO)](https://github.com/szczepanikoww/Advanced-Data-Structures---excercies/wiki/03.-Stos-(Stack))
 4.  [Kolejka (FIFO)](https://github.com/szczepanikoww/Advanced-Data-Structures---excercies/wiki/04.-Kolejka-(queue))
