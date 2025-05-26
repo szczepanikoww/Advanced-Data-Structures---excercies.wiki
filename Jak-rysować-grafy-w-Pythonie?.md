@@ -116,7 +116,7 @@ Aby łatwiej można było sobie wyobrazić, w jaki sposób przypisać pozycje dl
 
 ![image](https://github.com/user-attachments/assets/29cee394-fb9a-4ec1-aad7-6c59cb37a92e)
 
-Wierzchołki rysowane są w układzie kartezjańskim i na obrazku powyżej zajmują takie same pozycje, jak w przykładowym kodzie powyżej.
+Wierzchołki rysowane są w układzie kartezjańskim (tylko z osiami na odwrót - oś x jest zamieniona z osią y) i na obrazku powyżej zajmują takie same pozycje, jak w przykładowym kodzie powyżej.
 Jeśli chcesz wyświetlić swój graf z siatką, wystarczy, że przed wyświetleniem wykresu dodasz te dwie linijki kodu:
 
 ```python
